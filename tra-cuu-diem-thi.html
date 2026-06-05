@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="uzXZTxTd9ZbdQrgBlPBTdoxDQtGUywlXryoStcZc">
+    <meta data-n-head="true" data-hid="description" name="description" content="Hệ thống tuyển sinh đầu cấp trực tuyến">
+    <title data-n-head="true">Tra cứu điểm thi</title>
+
+    <link rel="icon" type="image/x-icon" href="https://tsdc.edu.vn/images/ico.png?v=2">
+    <base href="https://tsdc.edu.vn/hung-yen/">
+    <link href="https://tsdc.edu.vn/css/ionicons.min.css" rel="stylesheet">
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-70T3H4VQES"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-70T3H4VQES');
+	</script>
+    <script>
+
+
+
+
+        var DEBUG = false;
+                            var DEBUG = true;
+        
+                    console.log = function name() {}
+        
+    </script>
+
+    <script>
+        var reloadPage = setTimeout(()=>{
+            location.reload()
+        }, 30000);
+        document.onreadystatechange = function () {
+            if (document.readyState == "complete") {
+                clearTimeout(reloadPage);
+                document.querySelector("#loader").style.display = "none";
+            }
+
+        };
+    </script>
+    <link rel="stylesheet" href="https://tsdc.edu.vn/css/app.css?t=1780629822">
+
+    <style>
+        .maintain .page-breadcrumb{
+            display: none;
+        }
+    </style>
+    <style>
+        #loader {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(3,53,108,0.15);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lds-facebook {
+            display: inline-block;
+            position: relative;
+            width: 80px;
+            height: 80px;
+        }
+        .lds-facebook div {
+            display: inline-block;
+            position: absolute;
+            left: 8px;
+            width: 16px;
+            background: #fff;
+            animation: lds-facebook 1.2s cubic-bezier(0, 0.5, 0.5, 1) infinite;
+        }
+        .lds-facebook div:nth-child(1) {
+            left: 8px;
+            animation-delay: -0.24s;
+        }
+        .lds-facebook div:nth-child(2) {
+            left: 32px;
+            animation-delay: -0.12s;
+        }
+        .lds-facebook div:nth-child(3) {
+            left: 56px;
+            animation-delay: 0;
+        }
+        @keyframes lds-facebook {
+            0% {
+                top: 8px;
+                height: 64px;
+            }
+            50%, 100% {
+                top: 24px;
+                height: 32px;
+            }
+        }
+        .header-desktop__mainbar.sticky-top {
+            width: 100%;
+            top: -50px;
+            z-index: 9999;
+            position: fixed;
+            transition: top 0.3s ease-in-out;
+        }
+    </style>
+   
+    <meta name="province" content="33">
+</head>
+
+<body class="">
+<div id="loader">
+    <div class="site-identify" style="display: flex;flex-direction: column;align-items: center;justify-content: center">
+        <div style="text-align: center">
+            <div class="site-identify__logo">
+                <img src="https://tsdc.edu.vn/images/logo.png?v=2" alt="logo" style="max-width: 80px">
+            </div>
+            <div>
+                <div class="lds-facebook"><div></div><div></div><div></div></div>
+            </div>
+        </div>
+        <div style="color: #FFF">Vui lòng đợi trong giây lát...</div>
+    </div>
+
+
+</div>
+    <div class="header">
+        <div class="header-desktop d-none d-lg-block">
+    <div class="header-desktop__topbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 align-self-center">
+                                    </div>
+                <div class="col-md-6 align-self-center">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center pt-2 pb-2">
+    <div class="d-flex align-items-center">
+        <a class="site-identify" href="#">
+                <div class="site-identify__logo">
+                    <img src="https://tsdc.edu.vn/images/logo.png?v=2" alt="logo" style="max-width: 80px">
+                </div>
+
+
+
+
+
+
+
+
+
+        </a>
+        <div class="site-identify__slogan">
+            <div class="site-identify__title">
+                Hệ thống tuyển sinh trực tuyến
+            </div>
+            <div class="site-identify__province">
+                Hưng Yên
+            </div>
+            
+            
+            
+            
+            
+            
+            
+            
+        </div>
+    </div>
+
+    </div>
+    </div>
+    <div class="header-desktop__mainbar">
+        <div class="container">
+            <div class="d-flex justify-content-between">
+                <div class="main-menu">
+    <ul class="main-menu__list">
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/thong-tin-tuyen-sinh">Thông tin tuyển sinh</a>
+        </li>
+
+                    <li class="main-menu__item ">
+                <a href="https://tsdc.edu.vn/hung-yen/dang-ky-ho-so-tuyen-sinh">Đăng ký tuyển sinh</a>
+            </li>
+        
+
+
+        <li class="main-menu__item active">
+            <a>Tra cứu <i class="el-icon-arrow-down" aria-hidden="true"></i></a>
+            <ul class="main-menu__list-sub">
+                                    <li class="main-menu__item ">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-truong-tuyen-sinh">Tra cứu trường tuyển sinh</a>
+                    </li>
+                                                                    <li class="main-menu__item ">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-lich-su-ho-so">Tra cứu lịch sử hồ sơ</a>
+                    </li>
+                                                                    <li class="main-menu__item active">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-diem-thi">Tra cứu điểm thi</a>
+                    </li>
+                                                                                                                                                                                                    <li class="main-menu__item ">
+                    <a href="https://tsdc.edu.vn/hung-yen/doi-ma-bao-mat">Đổi mã bảo mật</a>
+                </li>
+
+
+            </ul>
+        </li>
+
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/huong-dan-su-dung">Hướng Dẫn</a>
+        </li>
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/tin-tuc">Tin tức</a>
+        </li>
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/bieu-mau">Biểu mẫu</a>
+        </li>
+    </ul>
+</div>
+            </div>
+
+        </div>
+    </div>
+    <div id="sticky-element" class="header-desktop__mainbar sticky-top">
+        <div class="container">
+            <div class="d-flex justify-content-between">
+                <div class="main-menu">
+    <ul class="main-menu__list">
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/thong-tin-tuyen-sinh">Thông tin tuyển sinh</a>
+        </li>
+
+                    <li class="main-menu__item ">
+                <a href="https://tsdc.edu.vn/hung-yen/dang-ky-ho-so-tuyen-sinh">Đăng ký tuyển sinh</a>
+            </li>
+        
+
+
+        <li class="main-menu__item active">
+            <a>Tra cứu <i class="el-icon-arrow-down" aria-hidden="true"></i></a>
+            <ul class="main-menu__list-sub">
+                                    <li class="main-menu__item ">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-truong-tuyen-sinh">Tra cứu trường tuyển sinh</a>
+                    </li>
+                                                                    <li class="main-menu__item ">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-lich-su-ho-so">Tra cứu lịch sử hồ sơ</a>
+                    </li>
+                                                                    <li class="main-menu__item active">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-diem-thi">Tra cứu điểm thi</a>
+                    </li>
+                                                                                                                                                                                                    <li class="main-menu__item ">
+                    <a href="https://tsdc.edu.vn/hung-yen/doi-ma-bao-mat">Đổi mã bảo mật</a>
+                </li>
+
+
+            </ul>
+        </li>
+
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/huong-dan-su-dung">Hướng Dẫn</a>
+        </li>
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/tin-tuc">Tin tức</a>
+        </li>
+        <li class="main-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/bieu-mau">Biểu mẫu</a>
+        </li>
+    </ul>
+</div>
+            </div>
+
+        </div>
+    </div>
+</div>
+        <div class="header-mobile d-lg-none">
+    <div class="header-mobile__top">
+        <div class="container">
+            <div class="topbar-mobile">
+    <div class="topbar-mobile__left">
+        <div class="d-flex justify-content-between align-items-center pt-2 pb-2">
+    <div class="d-flex align-items-center">
+        <a class="site-identify" href="#">
+                <div class="site-identify__logo">
+                    <img src="https://tsdc.edu.vn/images/logo.png?v=2" alt="logo" style="max-width: 80px">
+                </div>
+
+
+
+
+
+
+
+
+
+        </a>
+        <div class="site-identify__slogan">
+            <div class="site-identify__title">
+                Hệ thống tuyển sinh trực tuyến
+            </div>
+            <div class="site-identify__province">
+                Hưng Yên
+            </div>
+            
+            
+            
+            
+            
+            
+            
+            
+        </div>
+    </div>
+
+    </div>
+    </div>
+    <div class="topbar-mobile__right">
+        <span class="topbar-mobile__toggle"></span>
+    </div>
+</div>        </div>
+    </div>
+    <div class="mobile-menu">
+    <ul class="mobile-menu__list">
+        <li class="mobile-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/thong-tin-tuyen-sinh">Thông tin tuyển sinh</a>
+        </li>
+
+                    <li class="mobile-menu__item ">
+                <a href="https://tsdc.edu.vn/hung-yen/dang-ky-ho-so-tuyen-sinh">Đăng ký tuyển sinh</a>
+            </li>
+        
+
+        <li class="mobile-menu__item has-sub">
+            <a>Tra cứu</a>
+            <ul class="mobile-menu__list-sub">
+                                    <li class="mobile-menu__item ">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-truong-tuyen-sinh">Tra cứu trường tuyển sinh</a>
+                    </li>
+                                                                    <li class="mobile-menu__item ">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-lich-su-ho-so">Tra cứu lịch sử hồ sơ</a>
+                    </li>
+                                                                    <li class="mobile-menu__item active">
+                        <a href="https://tsdc.edu.vn/hung-yen/tra-cuu-diem-thi">Tra cứu điểm thi</a>
+                    </li>
+                                                                                    
+                                                                                                                <li class="mobile-menu__item ">
+                    <a href="https://tsdc.edu.vn/hung-yen/doi-ma-bao-mat">Đổi mã bảo mật</a>
+                </li>
+
+
+            </ul>
+        </li>
+
+        <li class="mobile-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/huong-dan-su-dung">Hướng Dẫn</a>
+        </li>
+        <li class="mobile-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/tin-tuc">Tin tức</a>
+        </li>
+        <li class="mobile-menu__item ">
+            <a href="https://tsdc.edu.vn/hung-yen/bieu-mau">Biểu mẫu</a>
+        </li>
+    </ul>
+</div>
+</div>    </div>
+    <div class="container">
+        <div class="page-breadcrumb" style="background-image: url('https://tsdc.edu.vn/images/bg_breadcumb.png?v=1780629822');">
+            <h1 class="page__title">
+                Tra cứu điểm thi            </h1>
+                    </div>
+    </div>
+
+
+<div class="main">
+    <div class="container">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="history-profile">
+
+        <div id="app">
+            <tra-cuu-diem-thi
+                :enable_tra_cuu="0"
+                :api_tra_cuu="'https://tsdc-tracuu.tsdc.edu.vn'"
+                :ma_tinh_thanh="'33'" :org_id="''"
+            >
+
+            </tra-cuu-diem-thi>
+        </div>
+    </div>
+    </div>
+</div>
+<div class="footer">
+    <div class="container">
+        <div class="footer-site">
+            <div class="container mt-3">
+                <div class="row justify-content-center">
+
+                    <div class="footer-info">
+
+    <div class="footer-info__logo" >
+        <img src="https://tsdc.edu.vn/images/logo.png?v=2" style="max-width: 100px">
+    </div>
+
+    <div class="footer-info__title">
+        Hệ thống tuyển sinh trực tuyến
+    </div>
+    <div class="footer-info__province">
+        Hưng Yên
+    </div>
+</div>
+                </div>
+                <div class="row justify-content-center align-items-center d-flex text-white mt-3" style="font-size:20px;font-family:UTM HelvetIns,sans-serif">
+                    <span>HỖ TRỢ KHÁCH HÀNG:</span>
+                    <div class="mx-3">
+                        <i class="fa fa-phone" style="transform:rotate(90deg); color: #6dff00"></i>
+                        <span class="text-white">
+                                18008000
+                                <span class="small"> (Nhánh số 2)</span>
+                            </span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="loading">
+    <div class="loader"></div>
+</div>
+
+<script>
+    // JavaScript to add the 'is-sticky' class when scrolling beyond 200px
+    const stickyElement = document.getElementById('sticky-element');
+    const offset        = 300;
+
+    if(stickyElement) {
+        window.addEventListener('scroll', () => {
+            if(window.scrollY >= offset) {
+                stickyElement.classList.add('show');
+            } else {
+                stickyElement.classList.remove('show');
+            }
+        });
+    }
+
+</script>
+
+    <script src="https://tsdc.edu.vn/js/tra-cuu-diem-thi.js?t=1780629822"></script>
+    <script>
+        document.addEventListener('keydown', function (e) {
+            if (e.key === "F12") {
+                e.preventDefault();
+            }
+            if ((e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'C')) ||
+                (e.ctrlKey && e.key === 'U')) {
+                e.preventDefault();
+            }
+        });
+        document.addEventListener('contextmenu', function (e) {
+            e.preventDefault();
+        });
+    </script>
+<script src="https://tsdc.edu.vn/js/dropzone.js"></script>
+<script src="https://tsdc.edu.vn/js/app.js" charset="UTF-8"></script>
+<link rel="stylesheet" href="https://tsdc.edu.vn/css/custom.css?t=1780629822">
+</body>
+</html>
